@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>19/419363/341268.kml</name>
+<description></description>
+<Style><ListStyle id="hideChildren">
+<listItemType>checkHideChildren</listItemType>
+</ListStyle>
+</Style>
+<Folder>
+<Region>
+<LatLonAltBox>
+<north>47.645499176148817</north>
+<south>47.645036570200254</south>
+<east>107.954406738281250</east>
+<west>107.953720092773438</west>
+</LatLonAltBox>
+<Lod>
+<minLodPixels>128</minLodPixels>
+<maxLodPixels>-1</maxLodPixels>
+</Lod>
+</Region>
+<GroundOverlay>
+<drawOrder>38</drawOrder>
+<Icon>
+<href>../../19/419363/341268.png</href>
+</Icon>
+<LatLonBox>
+<north>47.645499176148817</north>
+<south>47.645036570200254</south>
+<east>107.954406738281250</east>
+<west>107.953720092773438</west>
+</LatLonBox>
+</GroundOverlay>
+
+</Folder>
+
+</Document>
+</kml>
